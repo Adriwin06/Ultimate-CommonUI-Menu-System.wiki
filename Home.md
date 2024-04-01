@@ -1,0 +1,7 @@
+# Introduction
+
+Here you will learn how everything works inside this project, so you will be able to use it in your own project and build on it. Please keep in mind that it will be a lot of work for me to write and maintain this wiki, so please be tolerant if something is missing or has been changed.
+
+# Preview
+
+You can watch a video preview of this project [here](https://www.youtube.com/watch?v=kMl2IzHS-JA), but keep in mind that even if I will try to update the link and make new videos, it might be outdated and the real project is better.
