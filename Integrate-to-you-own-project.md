@@ -35,3 +35,6 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 6. You will be prompted to restart the editor, so do it by clicking on "Restart Now"
 
      ![Restart Requiered Prompt](https://i.imgur.com/cCMkJEw.png)
+
+## Adding the Plugins
+You can either add them to your engine plugin folder or to your 
