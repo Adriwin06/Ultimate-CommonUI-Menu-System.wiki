@@ -37,4 +37,25 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
      ![Restart Requiered Prompt](https://i.imgur.com/cCMkJEw.png)
 
 ## Adding the Plugins
-You can either add them to your engine plugin folder or to your 
+1. You can either add them to your engine plugin folder or to your project folder. More details [here](https://github.com/Adriwin06/Ultimate-UE5-CommonUI-Full-Game-Menu-System/wiki/Getting-Started#how-to-fix-it)
+2. Enable them all in your project before continuing
+3. Close your project
+
+## Adding the files to your project
+1. Open the local files of my project by clicking on "Show in Explorer" with GitHub Desktop
+
+     ![GitHub Desktop show in explorer image](https://i.imgur.com/DyzePJX.png)
+
+     ![Local Files Image](https://i.imgur.com/SWeqnqU.png)
+
+2. Go to \content\ and copy the CommonUI folder
+
+     ![Copy CommonUI folder image](https://i.imgur.com/9Bvnp1r.png)
+
+3. Go to the \content\ folder of your project and paste it
+
+![Your project content Image](https://i.imgur.com/Gjg95Jy.png)
+
+## Setup your project for these new files
+1. Open your project again
+2.
