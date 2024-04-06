@@ -83,3 +83,11 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 5. Again, change the parameters to be the same as in my project, so as I am writing this
      
      ![Filled Common UI Editor Settings Image](https://i.imgur.com/XdTcDzN.png)
+
+6. Finally, go to Project Settings>User Interface
+
+     ![User Interface Settings Image](https://i.imgur.com/kdwyBcr.png)
+
+7. Set "Render Focus Rule" to "Never"
+
+     ![Render Focus Rule Setting Image](https://i.imgur.com/0YrdKIs.png)
