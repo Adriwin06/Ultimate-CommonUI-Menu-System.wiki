@@ -22,3 +22,16 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 
      ![Restart Engine Prompt](https://i.imgur.com/PqIXxJI.png)
 
+4. Once restarted, go to Edit>Project Settings and search for "Viewport"
+
+     ![Project Settings, Viewport search](https://i.imgur.com/7s6yP34.png)
+
+5. Change the "Game Viewport Client Class" to "CommonGameViewport"
+
+     ![Change Game Viewport Cilent Class](https://i.imgur.com/o3hqUiA.png)
+
+     ![to CommonGameViewportClient](https://i.imgur.com/yAjPpbn.png)
+
+6. You will be prompted to restart the editor, so do it by clicking on "Restart Now"
+
+     ![Restart Requiered Prompt](https://i.imgur.com/cCMkJEw.png)
