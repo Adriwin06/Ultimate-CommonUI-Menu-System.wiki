@@ -131,3 +131,14 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 
 ## Adding Inputs
 1. Open your Character Blueprint
+     ![Character Blueprint Image](https://i.imgur.com/mWoSujx.png)
+
+2. Add the inputs you want to open the pause menu, mine are these
+
+     ![Pause Inputs Image](https://i.imgur.com/mWoSujx.png)
+
+3. Add those nodes and connect them to your Inputs Actions
+
+     ![Nodes to add Image](https://i.imgur.com/Gd8k7c8.png)
+
+4. You are good to go! Enjoy
