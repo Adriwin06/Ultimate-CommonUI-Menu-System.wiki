@@ -141,4 +141,4 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 
      ![Nodes to add Image](https://i.imgur.com/sCVV0km.png)
 
-4. You are good to go! Enjoy
+4. You are good to go! Enjoy The only thing is that Volumes slider in the "Audio" settings won't work. I will make another tutorial on how to make them work later.
