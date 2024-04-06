@@ -99,3 +99,12 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 9. Set Both Maps to "LVL_Frontend"
 
      ![Maps & Modes Settings Changed Image](https://i.imgur.com/Qy2KO6f.png)
+
+## Adapting your code
+1. If you have a custom Player Controller, open it
+
+     ![Player Controller Image](https://i.imgur.com/MdoOEUt.png)
+
+2. Add these nodes
+
+     ![Nodes to add Image](https://i.imgur.com/ZrKXT2L.png)
