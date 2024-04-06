@@ -75,3 +75,11 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 
           ![Filled Controller Data Settings Image](https://i.imgur.com/IhPaJjz.png)
      3. Enable "Allow Out Of Focus Device Input"
+
+4. Go to Project Settings>Plugins>Common UI Editor
+
+     ![Common UI Editor](https://i.imgur.com/WPfmvX5.png)
+
+5. Again, change the parameters to be the same as in my project, so as I am writing this
+     
+     ![Filled Common UI Editor Settings Image](https://i.imgur.com/XdTcDzN.png)
