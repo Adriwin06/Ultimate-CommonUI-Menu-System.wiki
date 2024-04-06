@@ -108,3 +108,23 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 2. Add these nodes
 
      ![Nodes to add Image](https://i.imgur.com/ZrKXT2L.png)
+
+3. Go to Content\CommonUI\Widgets
+
+     ![Content\CommonUI\Widgets Image](https://i.imgur.com/n4Py9pg.png)
+
+4. Open UI_MainMenu
+
+     ![UI_MainMenu Image](https://i.imgur.com/VEEaclM.png)
+
+5. Go to Graph on the top right
+
+     ![Graph Button Image](https://i.imgur.com/28v7Y7y.png)
+
+6. Set the "Level" variable to the level you want people to access via the main menu
+
+     ![Side Panel](https://i.imgur.com/wi4yjg4.png) 
+
+     ![with selected level](https://i.imgur.com/nONi5jz.png)
+
+     ![Level set](https://i.imgur.com/9OhiKKc.png)
