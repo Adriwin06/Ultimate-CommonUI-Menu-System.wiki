@@ -139,6 +139,6 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 
 3. Add those nodes and connect them to your Inputs Actions
 
-     ![Nodes to add Image](https://i.imgur.com/Gd8k7c8.png)
+     ![Nodes to add Image](https://i.imgur.com/Ihx5QD1.png)
 
 4. You are good to go! Enjoy
