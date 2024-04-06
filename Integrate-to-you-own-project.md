@@ -58,4 +58,20 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 
 ## Setup your project for these new files
 1. Open your project again
-2.
+2. Go to Project Settings>Game>Common Input System
+
+     ![Common Input System Settings Image](https://i.imgur.com/mNevAvO.png)
+
+3. Change the parameters to be the same as in my project, so as I am writing this:
+     1. Set Input Data to "CU_InputData"
+
+          ![Set Input Data Image](https://i.imgur.com/qC1ojat.png)
+
+          ![CU_InputData Image](https://i.imgur.com/E6LoKQ6.png)
+
+     2. In Platform Input>Windows>Default>Controller Data, add everything so it looks like this
+
+          ![Blank Controller Data Settings Image](https://i.imgur.com/NaRCSth.png)
+
+          ![Filled Controller Data Settings Image](https://i.imgur.com/IhPaJjz.png)
+     3. Enable "Allow Out Of Focus Device Input"
