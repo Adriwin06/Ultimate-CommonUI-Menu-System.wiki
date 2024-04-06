@@ -12,13 +12,13 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 ## Setting up CommonUI in your project
 1. Go to Edit>Plugins and search for CommonUI
 
-![Plugins Common UI search](https://i.imgur.com/2IdwGpu.png)
+     ![Plugins Common UI search](https://i.imgur.com/2IdwGpu.png)
 
 2. Enable it
 
-![Common UI Plugin](https://i.imgur.com/TH3XFnx.png)
+     ![Common UI Plugin](https://i.imgur.com/TH3XFnx.png)
 
 3. Restart the Engine
 
-![Restart Engine Prompt](https://i.imgur.com/PqIXxJI.png)
+     ![Restart Engine Prompt](https://i.imgur.com/PqIXxJI.png)
 
