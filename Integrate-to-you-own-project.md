@@ -56,7 +56,7 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 
 ![Your project content Image](https://i.imgur.com/Gjg95Jy.png)
 
-## Setup your project for these new files
+## Setup your Project Settings for these new files
 1. Open your project again
 2. Go to Project Settings>Game>Common Input System
 
@@ -84,10 +84,18 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
      
      ![Filled Common UI Editor Settings Image](https://i.imgur.com/XdTcDzN.png)
 
-6. Finally, go to Project Settings>User Interface
+6. Go to Project Settings>User Interface
 
      ![User Interface Settings Image](https://i.imgur.com/kdwyBcr.png)
 
 7. Set "Render Focus Rule" to "Never"
 
      ![Render Focus Rule Setting Image](https://i.imgur.com/0YrdKIs.png)
+
+8. Go to Project Settings>Maps & Modes
+
+     ![Maps & Modes Settings Image](https://i.imgur.com/tMGWCMP.png)
+
+9. Set Both Maps to "LVL_Frontend"
+
+     ![Maps & Modes Settings Changed Image](https://i.imgur.com/Qy2KO6f.png)
