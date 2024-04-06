@@ -133,7 +133,7 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 1. Open your Character Blueprint
      ![Character Blueprint Image](https://i.imgur.com/mWoSujx.png)
 
-2. Add the inputs you want to open the pause menu, mine are these
+2. Add the inputs you want to open the pause menu with, mine are these
 
      ![Pause Inputs Image](https://i.imgur.com/mWoSujx.png)
 
