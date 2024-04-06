@@ -107,7 +107,7 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
 
 2. Add these nodes
 
-     ![Nodes to add Image](https://i.imgur.com/ZrKXT2L.png)
+     ![Nodes to add Image](https://i.imgur.com/4dtzutq.png)
 
 3. Go to Content\CommonUI\Widgets
 
@@ -128,3 +128,6 @@ It would be helpful to have some knowledge of CommonUI before continuing. You ca
      ![with selected level](https://i.imgur.com/nONi5jz.png)
 
      ![Level set](https://i.imgur.com/9OhiKKc.png)
+
+## Adding Inputs
+1. Open your Character Blueprint
