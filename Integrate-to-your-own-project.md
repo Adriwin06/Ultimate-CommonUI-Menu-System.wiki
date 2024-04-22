@@ -1,4 +1,4 @@
-This page is a Work in Progress.
+This page is a Work in Progress and hasn't been updated since a lot of commits so it might be a bit outdated.
 Images are hosted on [Imgur](https://imgur.com/a/uSESDBa)
 # Prerequisites
 ## Knowing the basics of Unreal Engine
