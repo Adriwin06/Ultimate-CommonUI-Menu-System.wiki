@@ -27,24 +27,4 @@
      ![Fetch Origin](https://i.imgur.com/TV7ns9P.png)
 
 3. If nothing change, you are up-to-date. If you now see "Pull Origin", then you are not
-4. Now you just have to click on "Pull Origin", wait, and you are good to go
-
-## If you have this Missing Plugins Modules error
-![Missing Plugins Module Image](https://i.imgur.com/S0dAVLV.png)
-
-### Description
-I know this error exist, but I can't find why. 
-By using those from my engine/plugins folder and by deleting those from the project it works, by doing the opposite no, and by copying those from my engine folder into the project's plugin folder and then deleting those from my engine/plugin it works, so far it seems logical, but except that GitHub Desktop tells me that there was no modification to any files... So I have no idea on how to fix this.
-
-### How to fix it
-1. Go to the [Requirements](https://github.com/Adriwin06/Ultimate-UE5-CommonUI-Full-Game-Menu-System?tab=readme-ov-file#requirements) section of the README.md
-
-![Required Plugins Table Image](https://i.imgur.com/lv4KhA9.png)
-
-2. Open the 3 Plugins links
-3. Download them all
-4. Add them all to you "Unreal Engine install path\UE_5.3\Engine\Plugins\Marketplace" folder
-5. Open the project folder
-6. Delete the "Plugins" Folder
-
-Now it will use the Plugins from your engine instead of the project and it will work.
+4. Now you just have to click on "Pull Origin", wait, and you are good to go.
