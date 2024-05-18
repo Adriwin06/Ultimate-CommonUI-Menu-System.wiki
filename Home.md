@@ -1,6 +1,6 @@
 ## Welcome
 
-Welcome to the Ultimate UE5 CommonUI Full Game Menu System wiki! I hope you will find it helpful.
+Welcome to the UCMS - Ultimate CommonUI Menu System wiki! I hope you will find it helpful.
 
 ## Introduction
 
