@@ -17,7 +17,7 @@
      ![GitHub Desktop Image](https://i.imgur.com/SeJX53l.png)
 
 8. Click "Show in Explorer" to access local files.
-9. You can now launch the project with the .uproject file
+9. You can now launch the project with the .uproject file. If you want to integrate it in your existing project, go read the [Integrate to you own project](https://github.com/Adriwin06/Ultimate-CommonUI-Menu-System/wiki/Integrate-to-your-own-project)
 
 ## Update your local files 
 ### With GitHub Desktop
