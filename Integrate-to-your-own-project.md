@@ -1,4 +1,4 @@
-This page is a Work in Progress and hasn't been updated since a lot of commits so it might be a bit outdated.
+This page is a Work in Progress and hasn't been updated since a lot of commits so it might be a bit outdated. I recommend you to see how it's done in the base project for each steps, and just copy how it's done for the base project in you own.
 Images are hosted on [Imgur](https://imgur.com/a/uSESDBa)
 # Prerequisites
 ## Knowing the basics of Unreal Engine
